@@ -7,4 +7,9 @@
         {% csrf_token %}
         <p><input type="submit" value="Login"></p>
     </form>
+
+    <form action="{% url 'social:begin' 'github' %}" method="post" style="display:inline;">
+        {% csrf_token %}
+        <button type="submit">Sign in with GitHub</button>
+    </form>
 {% endblock %}

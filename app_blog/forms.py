@@ -1,5 +1,5 @@
 from django.forms import (
-    Form, EmailField, CharField, Textarea, TextInput, ModelForm,
+    Form, EmailField, CharField, Textarea, TextInput, ModelForm, EmailInput,
 )
 from .models import Comment
 
@@ -33,9 +33,16 @@ class PostEmailForm(Form):
 
 
 class CommentForm(ModelForm):
+    name = CharField(required=True,
+                           widget=TextInput(attrs={"class": "form-control", 'placeholder': 'Name'}))
+    email = EmailField(required=True,
+                             widget=EmailInput(attrs={"class": "form-control", 'placeholder': 'Email'}))
+    body = CharField(required=True, widget=Textarea(attrs={"class": "form-control", 'placeholder': 'Text'}))
+
     class Meta:
         model = Comment
-        fields = ('name', 'email', 'body')
+        fields = ['name', 'email', 'body']
 
 class SearchForm(Form):
-    query = CharField()
+    query = CharField(
+        widget=TextInput(attrs={"class": "form-control mb-1", 'placeholder': 'Enter search term...'}))
