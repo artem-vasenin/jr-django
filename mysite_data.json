@@ -1,0 +1,496 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$QdsyUrtReNmZNxvYIxp6tG$igN3qTr0f7O6zqTpL+VvlSbifHMYoR7GnX0nbDvUR2o=",
+    "last_login": "2026-11-22T18:13:15.301Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "vip.9900@bk.ru",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-22T09:09:09.635Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "kmtzc481oxkr53dx0j472dtivwdqcd15",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP_C2ZBSurB49N43kAUWqRqalPZk_Lsh6UGvM5N5C0_HXvzRePNLElehxOWXBYpPrl2kB9X7KuNa920JsifytE3Oa-LX7Wz_BoVa6VuMijlP2oACYwBzJmZwOOaQ1KBHA5GdtUETRq0nDcAG0dlBOQ7E4vMF2Vk3kA:1xV3Zj:STBPJprQn9-c1-6WJ29QuTeRfHepOBJOftNoNlFSEe4",
+    "expire_date": "2026-12-06T09:09:31.398Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "v9wn3vbsb3ylr2ndf2ahlit46lh4e0ax",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP_C2ZBSurB49N43kAUWqRqalPZk_Lsh6UGvM5N5C0_HXvzRePNLElehxOWXBYpPrl2kB9X7KuNa920JsifytE3Oa-LX7Wz_BoVa6VuMijlP2oACYwBzJmZwOOaQ1KBHA5GdtUETRq0nDcAG0dlBOQ7E4vMF2Vk3kA:1xVC3v:O7exNAhal7WscK25Dz2vLHGz2o0PI4hrd0ehA9PNyeA",
+    "expire_date": "2026-12-06T18:13:15.302Z"
+  }
+},
+{
+  "model": "taggit.tag",
+  "fields": {
+    "name": "mummy",
+    "slug": "mummy"
+  }
+},
+{
+  "model": "taggit.tag",
+  "fields": {
+    "name": "verwolf",
+    "slug": "verwolf"
+  }
+},
+{
+  "model": "taggit.tag",
+  "fields": {
+    "name": "yetty",
+    "slug": "yetty"
+  }
+},
+{
+  "model": "taggit.tag",
+  "fields": {
+    "name": "vampires",
+    "slug": "vampires"
+  }
+},
+{
+  "model": "taggit.taggeditem",
+  "fields": {
+    "tag": [
+      "mummy"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": 3
+  }
+},
+{
+  "model": "taggit.taggeditem",
+  "fields": {
+    "tag": [
+      "verwolf"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": 3
+  }
+},
+{
+  "model": "taggit.taggeditem",
+  "fields": {
+    "tag": [
+      "vampires"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": 3
+  }
+},
+{
+  "model": "taggit.taggeditem",
+  "fields": {
+    "tag": [
+      "mummy"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": 1
+  }
+},
+{
+  "model": "taggit.taggeditem",
+  "fields": {
+    "tag": [
+      "mummy"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": 2
+  }
+},
+{
+  "model": "taggit.taggeditem",
+  "fields": {
+    "tag": [
+      "vampires"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": 4
+  }
+},
+{
+  "model": "app_blog.post",
+  "pk": 1,
+  "fields": {
+    "title": "Первыйнах",
+    "slug": "fp",
+    "body": "Первый пост",
+    "status": "PB",
+    "author": [
+      "admin"
+    ],
+    "publish": "2026-11-22T13:43:59Z",
+    "created_at": "2026-11-22T13:44:48.511Z",
+    "updated_at": "2026-11-23T13:21:50.615Z"
+  }
+},
+{
+  "model": "app_blog.post",
+  "pk": 2,
+  "fields": {
+    "title": "Второй нах",
+    "slug": "vtoroj-nah",
+    "body": "Второй пост",
+    "status": "DF",
+    "author": [
+      "admin"
+    ],
+    "publish": "2026-11-22T14:05:56Z",
+    "created_at": "2026-11-22T14:06:26.596Z",
+    "updated_at": "2026-11-23T13:21:55.339Z"
+  }
+},
+{
+  "model": "app_blog.post",
+  "pk": 3,
+  "fields": {
+    "title": "Ну че че и че?",
+    "slug": "another-post",
+    "body": "Post body.",
+    "status": "PB",
+    "author": [
+      "admin"
+    ],
+    "publish": "2026-11-22T14:12:40Z",
+    "created_at": "2026-11-22T14:12:50.751Z",
+    "updated_at": "2026-11-22T18:13:26.516Z"
+  }
+},
+{
+  "model": "app_blog.post",
+  "pk": 4,
+  "fields": {
+    "title": "Добавление постраничной разбивки",
+    "slug": "dobavlenie-postranichnoj-razbivki",
+    "body": "# :memo: Django Blog Project: MyBlog\r\n\r\n[![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/) [![Django](https://img.shields.io/badge/Django-6.0.3-green)](https://www.djangoproject.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue)](https://www.postgresql.org/) [![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple)](https://getbootstrap.com/)\r\n\r\nДобро пожаловать в **MyBlog** — современный блог на Django! :star:  \r\nЧитайте, делитесь и создавайте свои посты легко и удобно! :writing_hand:\r\n&nbsp;\r\n## :sparkles: Особенности\r\n---\r\n- :pencil2: Создание, редактирование и удаление постов\r\n- :newspaper: Поддержка Markdown и GitHub-эмодзи для оформления постов\r\n- :speech_balloon: Комментирование постов\r\n- :key: Регистрация и вход пользователей\r\n- :globe_with_meridians: Социальная авторизация (Google и GitHub)\r\n- :label: Навигация и рекомендации схожих постов с помощью тегов\r\n- :mag: Поиск по постам\r\n- :world_map: Карта сайта для SEO\r\n- :email: Возможность рекомендовать посты друзьям по почте\r\n\r\n## :hammer_and_wrench: Технологии\r\n---\r\n- Python 3.12 :snake:  \r\n- Django 6.0  :gear:\r\n- PostgreSQL :file_cabinet:  \r\n- Bootstrap 5 :art:\r\n\r\n## :computer: Установка\r\n---\r\n\r\n```bash\r\ngit clone https://github.com/<username>/myblog.git\r\ncd myblog\r\npython -m venv .venv\r\nsource .venv/bin/activate  # Linux/Mac\r\n.venv\\Scripts\\activate     # Windows\r\npip install -r requirements.txt\r\npython manage.py migrate\r\n```\r\n\r\n## :rocket: Запуск\r\n---\r\n```bash\r\npython manage.py runserver\r\n```\r\n\r\n## :page_facing_up: Лицензия\r\n---\r\nПроект лицензирован под MIT License. :memo:",
+    "status": "PB",
+    "author": [
+      "admin"
+    ],
+    "publish": "2026-11-22T18:17:34Z",
+    "created_at": "2026-11-22T18:18:06.199Z",
+    "updated_at": "2026-11-23T20:14:19.473Z"
+  }
+},
+{
+  "model": "app_blog.post",
+  "pk": 5,
+  "fields": {
+    "title": "По мере развития вашего блога",
+    "slug": "po-mere-razvitiya-vashego-bloga",
+    "body": "По мере развития вашего блога вы сможете легко накопить десятки и даже сотни постов в базе данных. Для того чтобы избежать перегрузки пользователей большим списком постов на одной странице, целесообразно разделить их на несколько страниц и добавить навигационные элементы для удобного перемещения между ними.",
+    "status": "PB",
+    "author": [
+      "admin"
+    ],
+    "publish": "2026-11-22T18:18:11Z",
+    "created_at": "2026-11-22T18:18:39.330Z",
+    "updated_at": "2026-11-22T18:18:39.330Z"
+  }
+},
+{
+  "model": "app_blog.comment",
+  "pk": 1,
+  "fields": {
+    "post": 3,
+    "name": "Мьюты",
+    "email": "vip.9900@bk.ru",
+    "body": "Супермьюты",
+    "created_at": "2026-11-23T12:22:59.672Z",
+    "updated_at": "2026-11-23T12:22:59.672Z",
+    "active": true
+  }
+},
+{
+  "model": "app_blog.comment",
+  "pk": 2,
+  "fields": {
+    "post": 3,
+    "name": "Kapiton",
+    "email": "vip.9900@bk.ru",
+    "body": "Megakapit",
+    "created_at": "2026-11-23T12:24:30.637Z",
+    "updated_at": "2026-11-23T12:24:30.637Z",
+    "active": true
+  }
+},
+{
+  "model": "app_blog.comment",
+  "pk": 3,
+  "fields": {
+    "post": 3,
+    "name": "Kapiton",
+    "email": "vip.9900@bk.ru",
+    "body": "Megakapit",
+    "created_at": "2026-11-23T12:26:42.252Z",
+    "updated_at": "2026-11-23T12:26:42.252Z",
+    "active": true
+  }
+},
+{
+  "model": "app_blog.comment",
+  "pk": 4,
+  "fields": {
+    "post": 3,
+    "name": "What",
+    "email": "are@are.are",
+    "body": "fuck!",
+    "created_at": "2026-11-23T12:37:19.233Z",
+    "updated_at": "2026-11-23T12:37:19.233Z",
+    "active": true
+  }
+},
+{
+  "model": "sites.site",
+  "fields": {
+    "domain": "localhost:8000",
+    "name": "localhost:8000"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-11-22T13:44:48.512Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "1",
+    "object_repr": "ID: 1 - Первыйнах...",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-11-22T14:06:26.597Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "2",
+    "object_repr": "ID: 2 - Второй нах...",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-11-22T18:13:26.517Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "3",
+    "object_repr": "ID: 3 - Ну че че и че?...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-11-22T18:18:06.200Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "4",
+    "object_repr": "ID: 4 - Добавление постраничной разбив...",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-11-22T18:18:39.331Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "5",
+    "object_repr": "ID: 5 - По мере развития вашего блога...",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-11-23T13:21:50.620Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "1",
+    "object_repr": "ID: 1 - Первыйнах...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Tags\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-11-23T13:21:55.345Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "2",
+    "object_repr": "ID: 2 - Второй нах...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Tags\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-11-23T19:17:04.760Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "4",
+    "object_repr": "ID: 4 - Добавление постраничной разбив...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Body\", \"Tags\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-11-23T19:19:00.297Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "4",
+    "object_repr": "ID: 4 - Добавление постраничной разбив...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Body\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-11-23T19:19:27.559Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "4",
+    "object_repr": "ID: 4 - Добавление постраничной разбив...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Body\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-11-23T20:14:19.476Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "app_blog",
+      "post"
+    ],
+    "object_id": "4",
+    "object_repr": "ID: 4 - Добавление постраничной разбив...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Body\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-11-25T17:57:12.820Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "sites",
+      "site"
+    ],
+    "object_id": "1",
+    "object_repr": "localhost:8000",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Domain name\", \"Display name\"]}}]"
+  }
+}
+]

@@ -15,6 +15,12 @@
 </header>
 
 <main class="main">
+  {% if messages %}
+    {% for message in messages %}
+        {{ message.tags }} {{ message }}
+    {% endfor %}
+  {% endif %}
+
   {% block content %}
     <div class="content">
       <h1>My Website</h1>

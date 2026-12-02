@@ -1,3 +1,4 @@
 .venv
 .idea
 base/env.py
+media
