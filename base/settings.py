@@ -41,8 +41,10 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'social_django',
     'django_bootstrap5',
+    'rest_framework',
     'taggit',
     'app_blog',
+    'app_blog_api.apps.AppBlogApiConfig',
     'app_accounts',
     'django.contrib.sites',
     'django.contrib.sitemaps',
@@ -58,6 +60,12 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
+
+REST_FRAMEWORK = {
+    "DEFAULT_PERMISSION_CLASSES": [
+        "rest_framework.permissions.AllowAny",
+    ],
+}
 
 ROOT_URLCONF = 'base.urls'
 

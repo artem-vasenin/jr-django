@@ -30,4 +30,5 @@ urlpatterns = [
     path('accounts/', include('app_accounts.urls')),
     path('accounts/', include('django.contrib.auth.urls')),
     path('oauth/', include('social_django.urls', namespace='social')),
+    path('api/', include('app_blog_api.urls')),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
